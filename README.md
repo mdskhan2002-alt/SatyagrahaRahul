@@ -1,4 +1,4 @@
-# RAGA - Satyagraha Offline
+# Satyagraha Offline
 
 Offline, accessible, and usability-enhanced build of the Satyagraha web application (`https://rahulgandhi.in/satyagraha`).
 
