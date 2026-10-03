@@ -1,0 +1,13 @@
+# Operating System Files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+
+# Editor directories
+.vscode/
+
+# Backup files
+*.bak
+
+# Log files
+*.log
